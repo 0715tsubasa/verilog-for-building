@@ -8,8 +8,7 @@ Three small but complete designs, simulated with the free, open-source
 required. Every project ships with a self-checking testbench that prints
 PASS or FAIL, so you never have to eyeball a waveform and hope.
 
-<!-- BOOK-LINK: replace the placeholder below with the Gumroad URL once the book is published -->
-> 📘 **The book:** _Verilog by Building_ (PDF, 25 pages, $9) — link to be added
+> 📘 **The book:** [_Verilog by Building_](https://tsubasaflight4.gumroad.com/l/blgnwl) (PDF, 25 pages, $9). Free sample chapter: https://tsubasaflight4.gumroad.com/l/eucyufx
 > once published. This repository contains all the code from the book; the
 > book adds the specifications, design walkthroughs, waveform guides,
 > common-mistake sections, and exercises.
